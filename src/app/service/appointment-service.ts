@@ -6,7 +6,7 @@ import { Observable } from 'rxjs';
   providedIn: 'root'
 })
 export class AppointmentService {
-  private apiUrl = 'http://localhost:5000/api/appointments';
+  private apiUrl = 'https://hospitalmanagement-backend-y325.onrender.com/api/appointments';
 
   constructor(private http: HttpClient) {}
 

@@ -40,7 +40,7 @@ export class Appointments implements OnInit {
   }
 
   loadPatients() {
-    fetch('http://localhost:5000/api/patients')
+    fetch('https://hospitalmanagement-backend-y325.onrender.com/api/patients')
       .then(res => res.json())
       .then(data => {
         this.patients = data;
@@ -50,7 +50,7 @@ export class Appointments implements OnInit {
   }
 
   loadDoctors() {
-    fetch('http://localhost:5000/api/doctors')
+    fetch('https://hospitalmanagement-backend-y325.onrender.com/doctors')
       .then(res => res.json())
       .then(data => this.doctors = data)
       .catch(() => this.showToast("⚠️ Failed to load doctors", "orange"));
