@@ -49,12 +49,17 @@ export class Appointments implements OnInit {
       .catch(() => this.showToast("⚠️ Failed to load patients", "orange"));
   }
 
-  loadDoctors() {
-    fetch('https://hospitalmanagement-backend-y325.onrender.com/doctors')
-      .then(res => res.json())
-      .then(data => this.doctors = data)
-      .catch(() => this.showToast("⚠️ Failed to load doctors", "orange"));
-  }
+loadDoctors() {
+  fetch('https://hospitalmanagement-backend-y325.onrender.com/api/doctors')
+    .then(res => res.json())
+    .then(data => {
+      this.doctors = data;
+      console.log('Doctors:', this.doctors);
+    })
+    .catch(() => {
+      this.showToast("⚠️ Failed to load doctors", "orange");
+    });
+}
 
   loadAppointments() {
     this.appointmentService.getAppointments().subscribe({

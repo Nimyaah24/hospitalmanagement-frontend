@@ -1,31 +1,114 @@
-nav {
-  text-align: center;
-  margin: 15px;
+/* MAIN PAGE */
+
+:host {
+  display: block;
+  min-height: 100vh;
+  background: #ffffff;
+  color: #1f2937;
 }
 
-nav a {
-  text-decoration: none;
-  margin: 0 10px;
-  padding: 6px 12px;
-  border-radius: 4px;
-  color: #2c3e50;
-  background: #ecf0f1;
-  transition: background 0.3s;
+
+/* HOSPITAL TITLE */
+
+.hospital-title {
+  color: #8b174f;
+  font-weight: 600;
+  letter-spacing: 1px;
 }
 
-nav a:hover {
-  background: #bdc3c7;
-}
-h2{
-  color: blue;
-  align-items: center;
-  justify-content: center;
+
+/* NAVBAR */
+
+.hospital-nav {
+  padding: 10px;
+  background: #faf7f9;
+  border-bottom: 1px solid #e4cbd8;
+
   display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
 }
 
 
-footer {
-  position: relative;
-  bottom: 0;
-  width: 100%;
+/* NAV LINKS */
+
+.nav-link-custom {
+  display: inline-block;
+
+  padding: 8px 16px;
+
+  color: #6b2146;
+
+  background: #f4edf1;
+
+  border-radius: 6px;
+
+  text-decoration: none;
+
+  transition: all 0.25s ease;
+
+  font-weight: 500;
+}
+
+
+.nav-link-custom:hover {
+  background: #f3d7e4;
+  color: #c2185b;
+}
+
+
+/* ACTIVE LINK */
+
+.nav-link-custom.active {
+  background: #d6336c;
+  color: #ffffff;
+
+  box-shadow: 0 3px 8px rgba(214, 51, 108, 0.25);
+}
+
+
+/* DIVIDER */
+
+.nav-divider {
+  color: #9c426a;
+  margin: 0 6px;
+}
+
+
+/* CONTENT */
+
+.hospital-container {
+  min-height: 420px;
+}
+
+
+/* FOOTER */
+
+.hospital-footer {
+  background: #faf7f9;
+
+  color: #6b7280;
+
+  padding: 22px 15px;
+
+  margin-top: 50px;
+
+  border-top: 1px solid #e4cbd8;
+}
+
+
+.hospital-footer strong {
+  color: #6b2146;
+}
+
+
+.hospital-footer a {
+  color: #d6336c;
+  text-decoration: underline;
+}
+
+
+.hospital-footer a:hover {
+  color: #a61e4d;
 }

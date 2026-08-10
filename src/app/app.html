@@ -1,21 +1,71 @@
-<h2 class="text-center mt-4 mb-3 text-primary">HOSPITAL WEBSITE MANAGEMENT</h2>
+<!-- HEADER  -->
 
-<nav style="padding: 10px; background: #f9f9f9; border-bottom: 1px solid #ccc;" class="mb-3 text-center">
-  <a routerLink="/appointments" routerLinkActive="active" class="mx-2 text-decoration-none">Appointments</a> |
-  <a routerLink="/doctors" routerLinkActive="active" class="mx-2 text-decoration-none">Doctors</a> |
-  <a routerLink="/patients" routerLinkActive="active" class="mx-2 text-decoration-none">Patients</a>
+<h2 class="hospital-title text-center mt-4 mb-3">
+  HOSPITAL MANAGEMENT SYSTEM
+</h2>
+
+
+<!--  NAVBAR  -->
+
+<nav class="hospital-nav mb-3 text-center">
+
+  <a
+    routerLink="/appointments"
+    routerLinkActive="active"
+    class="nav-link-custom"
+  >
+    Appointments
+  </a>
+
+  <span class="nav-divider">|</span>
+
+  <a
+    routerLink="/doctors"
+    routerLinkActive="active"
+    class="nav-link-custom"
+  >
+    Doctors
+  </a>
+
+  <span class="nav-divider">|</span>
+
+  <a
+    routerLink="/patients"
+    routerLinkActive="active"
+    class="nav-link-custom"
+  >
+    Patients
+  </a>
+
 </nav>
 
-<div class="container mb-5">
+
+<!--  CONTENT  -->
+
+<div class="container hospital-container mb-5">
+
   <router-outlet></router-outlet>
+
 </div>
 
-<!-- ✅ Footer -->
-<footer class="bg-light text-center text-muted py-3 mt-5 border-top">
+
+<!--  FOOTER -->
+
+<footer class="hospital-footer text-center">
+
   <div>
-    &copy; {{ currentYear }} Hospital Management System | Developed by <strong>Nimya K J</strong>
+    &copy; {{ currentYear }} Hospital Management System |
+    Developed by <strong>Nimya K J</strong>
   </div>
+
   <div>
-    <small>Need help? Contact us at <a href="mailto:support@hospital.com">support@hospital.com</a></small>
+    <small>
+      Need help?
+      Contact us at
+      <a href="mailto:support@hospital.com">
+        support@hospital.com
+      </a>
+    </small>
   </div>
+
 </footer>

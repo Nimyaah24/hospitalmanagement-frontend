@@ -1,13 +1,96 @@
+/* ================================
+   DOCTORS PAGE - COLOUR ONLY
+================================ */
+
+/* Card */
 .card {
   border-radius: 8px;
-  background-color: #f8f9fa;
+  background-color: #faf7f9;
 }
 
-.table th, .table td {
-  vertical-align: middle;
+
+/* Table header */
+.table-primary {
+  background-color: #f3d7e4 !important;
+  color: #5a173b !important;
 }
 
-.table-responsive {
-  max-height: 500px;
-  overflow-y: auto;
+.table-primary th {
+  background-color: #f3d7e4 !important;
+  color: #5a173b !important;
+  border-color: #dfbdcd !important;
+}
+
+
+/* Table borders */
+.table th,
+.table td {
+  border-color: #ead5df;
+}
+
+
+/* Row hover */
+.table tbody tr:hover {
+  background-color: #fff7fa;
+}
+
+
+/* Add / Update Doctor */
+.btn-primary {
+  background-color: #d6336c !important;
+  border-color: #d6336c !important;
+  color: #ffffff !important;
+}
+
+.btn-primary:hover {
+  background-color: #b92559 !important;
+  border-color: #b92559 !important;
+}
+
+
+/* Cancel */
+.btn-secondary {
+  background-color: #f4edf1 !important;
+  border-color: #d9b8c8 !important;
+  color: #6b2146 !important;
+}
+
+.btn-secondary:hover {
+  background-color: #ead5df !important;
+  border-color: #cfa8ba !important;
+  color: #6b2146 !important;
+}
+
+
+/* Edit */
+.btn-warning {
+  background-color: #f4c95d !important;
+  border-color: #e0b548 !important;
+  color: #4a3510 !important;
+}
+
+
+/* Delete */
+.btn-danger {
+  background-color: #c92a5a !important;
+  border-color: #c92a5a !important;
+  color: #ffffff !important;
+}
+
+.btn-danger:hover {
+  background-color: #a61e4d !important;
+  border-color: #a61e4d !important;
+}
+
+
+/* Input focus */
+.form-control:focus {
+  border-color: #d6336c !important;
+  box-shadow: 0 0 0 0.2rem rgba(214, 51, 108, 0.15) !important;
+}
+
+.doctor-heading {
+  color: #8b174f !important;
+  font-weight: 700;
+  letter-spacing: 1px;
 }
