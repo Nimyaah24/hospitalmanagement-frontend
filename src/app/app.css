@@ -1,5 +1,4 @@
 /* MAIN PAGE */
-
 :host {
   display: block;
   min-height: 100vh;
@@ -9,7 +8,6 @@
 
 
 /* HOSPITAL TITLE */
-
 .hospital-title {
   color: #8b174f;
   font-weight: 600;
@@ -18,7 +16,6 @@
 
 
 /* NAVBAR */
-
 .hospital-nav {
   padding: 10px;
   background: #faf7f9;
@@ -32,7 +29,6 @@
 
 
 /* NAV LINKS */
-
 .nav-link-custom {
   display: inline-block;
 
@@ -59,7 +55,6 @@
 
 
 /* ACTIVE LINK */
-
 .nav-link-custom.active {
   background: #d6336c;
   color: #ffffff;
@@ -69,7 +64,6 @@
 
 
 /* DIVIDER */
-
 .nav-divider {
   color: #9c426a;
   margin: 0 6px;
@@ -77,14 +71,12 @@
 
 
 /* CONTENT */
-
 .hospital-container {
   min-height: 420px;
 }
 
 
 /* FOOTER */
-
 .hospital-footer {
   background: #faf7f9;
 
